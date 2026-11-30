@@ -1,0 +1,1460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>educablue</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261122210033Q38CXJ</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202611222100332HSHA8</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>La salud y la enfermedad a través del teatro</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Situación de aprendizaje de Biología y Geología para 3.º de ESO</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>María Esther Pina Torres</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de aprendizaje de Biología y Geología de 3.º de ESO basada en la investigación de enfermedades y la representación teatral de una consulta médica.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>educablue</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796037326586</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>414bd9c4-e849-477d-a67f-dbd0a53b779b</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>414bd9c4-e849-477d-a67f-dbd0a53b779b</odePageId>
+      <odeBlockId>block-mws7uwqe-2qhcd2ntb</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>414bd9c4-e849-477d-a67f-dbd0a53b779b</odePageId>
+          <odeBlockId>block-mws7uwqe-2qhcd2ntb</odeBlockId>
+          <odeIdeviceId>idevice-1795374897202-u2dm8cawd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>La salud y la enfermedad a través del teatro</strong></p>
+<p style="text-align: justify;"><strong><img src="{{context_path}}/content/resources/a_colorful_detailed_playmobil_style_scene_toy_fi.png" width="1278" height="719" alt="" /></strong></p>
+<p style="text-align: justify;"><br /><strong>¿Te atreves a convertirte en médico o médica por un día?</strong></p>
+<p style="text-align: justify;">Imagina que estás en una consulta médica. Una persona llega con determinados síntomas y necesita descubrir qué le ocurre. ¿Qué preguntas le harías? ¿Qué pruebas solicitarías? ¿Cómo explicarías su enfermedad?</p>
+<p style="text-align: justify;">En este proyecto de Biología y Geología de 3.º de ESO aprenderemos a comprender la salud y la enfermedad de una manera diferente: ¡a través del teatro!</p>
+<p style="text-align: justify;"><strong>¿Qué vamos a aprender?</strong></p>
+<p style="text-align: justify;">A lo largo del proyecto aprenderemos a:</p>
+<p style="text-align: justify;">- Relacionar las enfermedades con los órganos, aparatos y sistemas del cuerpo humano.<br />- Diferenciar las enfermedades infecciosas de las no infecciosas.<br />- Comprender la relación entre síntomas, pruebas diagnósticas, diagnóstico y tratamiento.<br />- Buscar y seleccionar información científica fiable.<br />- Trabajar en equipo, comunicarnos con claridad y desarrollar la empatía.<br />- Utilizar responsablemente las herramientas digitales y citar las fuentes consultadas.</p>
+<p style="text-align: justify;"><br /><strong>Nuestro reto final</strong></p>
+<p style="text-align: justify;">Trabajaréis por parejas para representar una consulta médica ficticia.</p>
+<p style="text-align: justify;">Una persona interpretará al paciente y otra al médico o médica. Tendréis que investigar una enfermedad, elaborar un guion y representar una consulta en la que aparezcan:</p>
+<p style="text-align: justify;">- Los síntomas del paciente.<br />- Las pruebas diagnósticas solicitadas y su finalidad.<br />- Los resultados simulados de las pruebas.<br />- El diagnóstico de la enfermedad.<br />- Una explicación general del tratamiento.</p>
+<p style="text-align: justify;"><br /><strong>¡Importante!</strong> Aunque cada integrante tenga un papel diferente, ambos deberéis comprender la enfermedad y participar en la investigación.</p>
+<p style="text-align: justify;"><strong>¿Cómo vamos a trabajar?</strong></p>
+<p style="text-align: justify;">Comenzaremos conociendo diferentes enfermedades mientras estudiamos las funciones de nutrición, relación y reproducción y sus aparatos y sistemas.</p>
+<p style="text-align: justify;">Después, dedicaremos aproximadamente entre seis y ocho sesiones a investigar el caso, elaborar y revisar el guion, ensayar y realizar las representaciones.</p>
+<p style="text-align: justify;">Dispondréis de recursos digitales seleccionados, modelos de guion, glosarios y apoyos visuales. También podréis utilizar notas durante la representación.</p>
+<p style="text-align: justify;"><strong>¿Preparados para el reto?</strong></p>
+<p style="text-align: justify;">La finalidad no es demostrar quién actúa mejor, sino comprender una enfermedad y ser capaces de explicarla correctamente utilizando conocimientos científicos.</p>
+<p style="text-align: justify;"><strong>¡La consulta está a punto de abrir sus puertas!</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795374897202-u2dm8cawd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>La salud y la enfermedad a través del teatro</strong></p>\n<p style=\"text-align: justify;\"><strong><img src=\"{{context_path}}/content/resources/a_colorful_detailed_playmobil_style_scene_toy_fi.png\" width=\"1278\" height=\"719\" alt=\"\" /></strong></p>\n<p style=\"text-align: justify;\"><br /><strong>¿Te atreves a convertirte en médico o médica por un día?</strong></p>\n<p style=\"text-align: justify;\">Imagina que estás en una consulta médica. Una persona llega con determinados síntomas y necesita descubrir qué le ocurre. ¿Qué preguntas le harías? ¿Qué pruebas solicitarías? ¿Cómo explicarías su enfermedad?</p>\n<p style=\"text-align: justify;\">En este proyecto de Biología y Geología de 3.º de ESO aprenderemos a comprender la salud y la enfermedad de una manera diferente: ¡a través del teatro!</p>\n<p style=\"text-align: justify;\"><strong>¿Qué vamos a aprender?</strong></p>\n<p style=\"text-align: justify;\">A lo largo del proyecto aprenderemos a:</p>\n<p style=\"text-align: justify;\">- Relacionar las enfermedades con los órganos, aparatos y sistemas del cuerpo humano.<br />- Diferenciar las enfermedades infecciosas de las no infecciosas.<br />- Comprender la relación entre síntomas, pruebas diagnósticas, diagnóstico y tratamiento.<br />- Buscar y seleccionar información científica fiable.<br />- Trabajar en equipo, comunicarnos con claridad y desarrollar la empatía.<br />- Utilizar responsablemente las herramientas digitales y citar las fuentes consultadas.</p>\n<p style=\"text-align: justify;\"><br /><strong>Nuestro reto final</strong></p>\n<p style=\"text-align: justify;\">Trabajaréis por parejas para representar una consulta médica ficticia.</p>\n<p style=\"text-align: justify;\">Una persona interpretará al paciente y otra al médico o médica. Tendréis que investigar una enfermedad, elaborar un guion y representar una consulta en la que aparezcan:</p>\n<p style=\"text-align: justify;\">- Los síntomas del paciente.<br />- Las pruebas diagnósticas solicitadas y su finalidad.<br />- Los resultados simulados de las pruebas.<br />- El diagnóstico de la enfermedad.<br />- Una explicación general del tratamiento.</p>\n<p style=\"text-align: justify;\"><br /><strong>¡Importante!</strong> Aunque cada integrante tenga un papel diferente, ambos deberéis comprender la enfermedad y participar en la investigación.</p>\n<p style=\"text-align: justify;\"><strong>¿Cómo vamos a trabajar?</strong></p>\n<p style=\"text-align: justify;\">Comenzaremos conociendo diferentes enfermedades mientras estudiamos las funciones de nutrición, relación y reproducción y sus aparatos y sistemas.</p>\n<p style=\"text-align: justify;\">Después, dedicaremos aproximadamente entre seis y ocho sesiones a investigar el caso, elaborar y revisar el guion, ensayar y realizar las representaciones.</p>\n<p style=\"text-align: justify;\">Dispondréis de recursos digitales seleccionados, modelos de guion, glosarios y apoyos visuales. También podréis utilizar notas durante la representación.</p>\n<p style=\"text-align: justify;\"><strong>¿Preparados para el reto?</strong></p>\n<p style=\"text-align: justify;\">La finalidad no es demostrar quién actúa mejor, sino comprender una enfermedad y ser capaces de explicarla correctamente utilizando conocimientos científicos.</p>\n<p style=\"text-align: justify;\"><strong>¡La consulta está a punto de abrir sus puertas!</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws7rtel-klwc9zheb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos y seguridad digital</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y seguridad digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y seguridad digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Protección de datos y seguridad digital</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws7rtel-klwc9zheb</odePageId>
+      <odeBlockId>block-mws8zblr-7vldpdspo</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws7rtel-klwc9zheb</odePageId>
+          <odeBlockId>block-mws8zblr-7vldpdspo</odeBlockId>
+          <odeIdeviceId>idevice-1795376782716-zr355d6a9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Protegemos nuestros datos personales</strong></p>
+<p style="text-align: justify;"><br />Durante nuestro proyecto utilizaremos herramientas digitales para investigar enfermedades, elaborar guiones y compartir información.</p>
+<p style="text-align: justify;">Antes de comenzar, es importante aprender a proteger nuestra privacidad y respetar los derechos digitales de otras personas.</p>
+<p style="text-align: justify;"><strong>Recuerda</strong>: los casos médicos que representaremos serán ficticios. Nunca utilizaremos datos de salud reales.</p>
+<p style="text-align: justify;">Consulta el siguiente documento y sigue sus recomendaciones durante todo el proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795376782716-zr355d6a9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Protegemos nuestros datos personales</strong></p>\n<p style=\"text-align: justify;\"><br />Durante nuestro proyecto utilizaremos herramientas digitales para investigar enfermedades, elaborar guiones y compartir información.</p>\n<p style=\"text-align: justify;\">Antes de comenzar, es importante aprender a proteger nuestra privacidad y respetar los derechos digitales de otras personas.</p>\n<p style=\"text-align: justify;\"><strong>Recuerda</strong>: los casos médicos que representaremos serán ficticios. Nunca utilizaremos datos de salud reales.</p>\n<p style=\"text-align: justify;\">Consulta el siguiente documento y sigue sus recomendaciones durante todo el proyecto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws7rtel-klwc9zheb</odePageId>
+      <odeBlockId>block-mws93icy-w5kyns600</odeBlockId>
+      <blockName>Archivos adjuntos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws7rtel-klwc9zheb</odePageId>
+          <odeBlockId>block-mws93icy-w5kyns600</odeBlockId>
+          <odeIdeviceId>idevice-1795376978097-czcm1tzpb</odeIdeviceId>
+          <odeIdeviceTypeName>file-attachment</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- File attachment iDevice template start -->
+<div class="exe-file-attachment-template">
+  <!-- iDevice content start -->
+  <div class="fileAttachment-IDevice"><ul class="fileAttachment-list"><li class="fileAttachment-item fileAttachment-item--pdf"><a class="fileAttachment-link" href="{{context_path}}/content/resources/Infografia_Seguridad_digital_Esther.pdf" download="Infografia_Seguridad_digital_Esther.pdf">
+                <span class="fileAttachment-icon fileAttachment-icon--pdf" aria-hidden="true"><svg class="fileAttachment-glyph" viewBox="0 0 40 48" width="40" height="48" focusable="false" aria-hidden="true"><path class="fileAttachment-glyph-page" d="M4 2h22l10 10v34a0 0 0 0 1 0 0H4a0 0 0 0 1 0 0V2z"/><path class="fileAttachment-glyph-fold" d="M26 2l10 10H26z"/><text class="fileAttachment-glyph-label" x="20" y="34" text-anchor="middle">PDF</text></svg></span>
+                <span class="fileAttachment-text">
+                    <span class="exe-sr-only">Descargar </span><span class="fileAttachment-title">Infografia_Seguridad_digital_Esther.pdf</span>
+                    <span class="fileAttachment-meta">68.3 KB</span>
+                </span>
+            </a></li></ul></div>
+  <!-- iDevice content end -->
+</div>
+<!-- File attachment iDevice template end -->
+]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795376978097-czcm1tzpb","intro":"","showDescriptions":true,"attachments":[{"url":"{{context_path}}/content/resources/Infografia_Seguridad_digital_Esther.pdf","filename":"Infografia_Seguridad_digital_Esther.pdf","mimeType":"application/pdf","size":69899,"title":"","description":""}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws7pq03-9d00628ze</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Nuestro reto: el producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nuestro reto: el producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nuestro reto: el producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws7pq03-9d00628ze</odePageId>
+      <odeBlockId>block-mws9dd0g-i3igf6w9d</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws7pq03-9d00628ze</odePageId>
+          <odeBlockId>block-mws9dd0g-i3igf6w9d</odeBlockId>
+          <odeIdeviceId>idevice-1795377437726-m4zkx42nk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Nuestro reto: ¡Abrimos la consulta médica!</strong></p>
+<p style="text-align: justify;"><br /><strong>¿En qué consiste el desafío?</strong></p>
+<p style="text-align: justify;">Ha llegado el momento de poner en práctica vuestros conocimientos sobre el cuerpo humano, la salud y la enfermedad.</p>
+<p style="text-align: justify;"><em>Trabajaréis por parejas para preparar y representar una consulta médica ficticia.</em></p>
+<p style="text-align: justify;">Uno de los integrantes interpretará al paciente y el otro al médico o médica. Vuestra misión será investigar una enfermedad y explicar científicamente lo que sucede durante la consulta.</p>
+<p style="text-align: justify;"><strong>¿Qué debe incluir vuestra consulta?</strong></p>
+<p style="text-align: justify;">1. Presentación del paciente: explicad el motivo de la consulta y sus síntomas.<br />2. Pruebas diagnósticas: indicad qué pruebas solicita el médico o médica y para qué sirven.<br />3. Resultados: presentad resultados simulados coherentes con la enfermedad.<br />4. Diagnóstico: identificad la enfermedad y explicad su relación con el aparato o sistema afectado.<br />5. Tratamiento: explicad las medidas generales de tratamiento y, cuando corresponda, de prevención.</p>
+<p style="text-align: justify;"><strong>¿Cómo elaboraremos el guion?</strong></p>
+<p style="text-align: justify;">Utilizaremos <strong>Google Docs</strong>, siempre dentro del entorno digital autorizado por el centro, para escribir conjuntamente nuestro guion.</p>
+<p style="text-align: justify;">- Los dos integrantes participarán en la investigación, escritura y revisión.<br />- Utilizaremos una plantilla para organizar las partes de la consulta.<br />- Incluiremos las fuentes de información consultadas.<br />- La docente revisará el documento y realizará comentarios para ayudarnos a mejorarlo.<br />- Incorporaremos las correcciones antes de ensayar.</p>
+<p style="text-align: justify;"><strong>¿Qué apoyos tendremos?</strong></p>
+<p style="text-align: justify;">Dispondréis de un modelo de guion, ejemplos, explicaciones y tiempo de trabajo en clase.</p>
+<p style="text-align: justify;">Podréis utilizar apoyos visuales y consultar notas durante la representación. Si es necesario, se ofrecerán otras medidas de apoyo para facilitar la participación.</p>
+<p style="text-align: justify;"><strong>¡Protegemos nuestra privacidad!</strong></p>
+<p style="text-align: justify;">Todos los casos clínicos serán inventados. No utilizaremos historias médicas ni datos personales de pacientes reales.</p>
+<p style="text-align: justify;">El documento se compartirá únicamente con vuestra pareja y la docente, siguiendo las indicaciones del centro.</p>
+<p style="text-align: justify;"><strong>¿Qué tendremos que entregar?</strong></p>
+<p style="text-align: justify;"><em><strong>Un guion colaborativo revisado y una representación teatral de la consulta médica.</strong></em></p>
+<p style="text-align: justify;">Recordad que lo más importante no es actuar como profesionales del teatro, sino demostrar que comprendéis la enfermedad y que podéis explicarla utilizando conocimientos científicos correctos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795377437726-m4zkx42nk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Nuestro reto: ¡Abrimos la consulta médica!</strong></p>\n<p style=\"text-align: justify;\"><br /><strong>¿En qué consiste el desafío?</strong></p>\n<p style=\"text-align: justify;\">Ha llegado el momento de poner en práctica vuestros conocimientos sobre el cuerpo humano, la salud y la enfermedad.</p>\n<p style=\"text-align: justify;\"><em>Trabajaréis por parejas para preparar y representar una consulta médica ficticia.</em></p>\n<p style=\"text-align: justify;\">Uno de los integrantes interpretará al paciente y el otro al médico o médica. Vuestra misión será investigar una enfermedad y explicar científicamente lo que sucede durante la consulta.</p>\n<p style=\"text-align: justify;\"><strong>¿Qué debe incluir vuestra consulta?</strong></p>\n<p style=\"text-align: justify;\">1. Presentación del paciente: explicad el motivo de la consulta y sus síntomas.<br />2. Pruebas diagnósticas: indicad qué pruebas solicita el médico o médica y para qué sirven.<br />3. Resultados: presentad resultados simulados coherentes con la enfermedad.<br />4. Diagnóstico: identificad la enfermedad y explicad su relación con el aparato o sistema afectado.<br />5. Tratamiento: explicad las medidas generales de tratamiento y, cuando corresponda, de prevención.</p>\n<p style=\"text-align: justify;\"><strong>¿Cómo elaboraremos el guion?</strong></p>\n<p style=\"text-align: justify;\">Utilizaremos <strong>Google Docs</strong>, siempre dentro del entorno digital autorizado por el centro, para escribir conjuntamente nuestro guion.</p>\n<p style=\"text-align: justify;\">- Los dos integrantes participarán en la investigación, escritura y revisión.<br />- Utilizaremos una plantilla para organizar las partes de la consulta.<br />- Incluiremos las fuentes de información consultadas.<br />- La docente revisará el documento y realizará comentarios para ayudarnos a mejorarlo.<br />- Incorporaremos las correcciones antes de ensayar.</p>\n<p style=\"text-align: justify;\"><strong>¿Qué apoyos tendremos?</strong></p>\n<p style=\"text-align: justify;\">Dispondréis de un modelo de guion, ejemplos, explicaciones y tiempo de trabajo en clase.</p>\n<p style=\"text-align: justify;\">Podréis utilizar apoyos visuales y consultar notas durante la representación. Si es necesario, se ofrecerán otras medidas de apoyo para facilitar la participación.</p>\n<p style=\"text-align: justify;\"><strong>¡Protegemos nuestra privacidad!</strong></p>\n<p style=\"text-align: justify;\">Todos los casos clínicos serán inventados. No utilizaremos historias médicas ni datos personales de pacientes reales.</p>\n<p style=\"text-align: justify;\">El documento se compartirá únicamente con vuestra pareja y la docente, siguiendo las indicaciones del centro.</p>\n<p style=\"text-align: justify;\"><strong>¿Qué tendremos que entregar?</strong></p>\n<p style=\"text-align: justify;\"><em><strong>Un guion colaborativo revisado y una representación teatral de la consulta médica.</strong></em></p>\n<p style=\"text-align: justify;\">Recordad que lo más importante no es actuar como profesionales del teatro, sino demostrar que comprendéis la enfermedad y que podéis explicarla utilizando conocimientos científicos correctos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws7q1g4-qr4jk5mjb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para investigar</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para investigar</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para investigar</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws7q1g4-qr4jk5mjb</odePageId>
+      <odeBlockId>block-mwvwy9sa-zjhzzem6i</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws7q1g4-qr4jk5mjb</odePageId>
+          <odeBlockId>block-mwvwy9sa-zjhzzem6i</odeBlockId>
+          <odeIdeviceId>idevice-1795598443017-m0b7kwuui</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Recursos para investigar</strong></p>
+<p style="text-align: justify;"><br /><strong>¡Nos convertimos en investigadores!</strong></p>
+<p style="text-align: justify;">Para preparar vuestra consulta médica necesitaréis buscar información científica fiable sobre las enfermedades, sus síntomas, las pruebas diagnósticas y los tratamientos.</p>
+<p style="text-align: justify;">En este apartado encontraréis recursos digitales que os ayudarán a investigar y elaborar vuestro guion.</p>
+<p style="text-align: justify;"><strong>Nuestro panel de recursos: Padlet</strong></p>
+<p style="text-align: justify;">En este panel encontraréis materiales relacionados con la salud y la enfermedad que os servirán de apoyo durante vuestra investigación.</p>
+<p style="text-align: justify;"><strong title=""><a href="https://padlet.com/estherpina1/la-salud-y-la-enfermedad-a-traves-del-teatro-3-eso-s025cv51ikqigftwi5xb">Accede al Padlet</a></strong></p>
+<p style="text-align: justify;"><strong>Herramientas digitales: Symbaloo</strong></p>
+<p style="text-align: justify;">Esta recopilación reúne herramientas digitales que pueden ayudarnos a buscar información, organizar ideas y elaborar los materiales del proyecto.</p>
+<p style="text-align: justify;"><a href="https://www.symbaloo.com/shared/AAAAAsoDr8AAA41_IBjW4A=="><strong title="">Accede al Symbaloo</strong></a></p>
+<p style="text-align: justify;"><strong>Recuerda</strong></p>
+<p style="text-align: justify;">- Consulta fuentes fiables y contrasta la información.<br />- No copies textos sin comprenderlos.<br />- Anota las fuentes que utilices.<br />- Respeta los derechos de autor.<br />- No compartas datos médicos ni información personal real.</p>
+<p style="text-align: justify;"><br /><strong>¡Una buena investigación es el primer paso para una buena consulta médica!</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795598443017-m0b7kwuui","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Recursos para investigar</strong></p>\n<p style=\"text-align: justify;\"><br /><strong>¡Nos convertimos en investigadores!</strong></p>\n<p style=\"text-align: justify;\">Para preparar vuestra consulta médica necesitaréis buscar información científica fiable sobre las enfermedades, sus síntomas, las pruebas diagnósticas y los tratamientos.</p>\n<p style=\"text-align: justify;\">En este apartado encontraréis recursos digitales que os ayudarán a investigar y elaborar vuestro guion.</p>\n<p style=\"text-align: justify;\"><strong>Nuestro panel de recursos: Padlet</strong></p>\n<p style=\"text-align: justify;\">En este panel encontraréis materiales relacionados con la salud y la enfermedad que os servirán de apoyo durante vuestra investigación.</p>\n<p style=\"text-align: justify;\"><strong title=\"\"><a href=\"https://padlet.com/estherpina1/la-salud-y-la-enfermedad-a-traves-del-teatro-3-eso-s025cv51ikqigftwi5xb\">Accede al Padlet</a></strong></p>\n<p style=\"text-align: justify;\"><strong>Herramientas digitales: Symbaloo</strong></p>\n<p style=\"text-align: justify;\">Esta recopilación reúne herramientas digitales que pueden ayudarnos a buscar información, organizar ideas y elaborar los materiales del proyecto.</p>\n<p style=\"text-align: justify;\"><a href=\"https://www.symbaloo.com/shared/AAAAAsoDr8AAA41_IBjW4A==\"><strong title=\"\">Accede al Symbaloo</strong></a></p>\n<p style=\"text-align: justify;\"><strong>Recuerda</strong></p>\n<p style=\"text-align: justify;\">- Consulta fuentes fiables y contrasta la información.<br />- No copies textos sin comprenderlos.<br />- Anota las fuentes que utilices.<br />- Respeta los derechos de autor.<br />- No compartas datos médicos ni información personal real.</p>\n<p style=\"text-align: justify;\"><br /><strong>¡Una buena investigación es el primer paso para una buena consulta médica!</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws7qafi-z14u1kun2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Organizamos nuestro trabajo</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Organizamos nuestro trabajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Organizamos nuestro trabajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws7qafi-z14u1kun2</odePageId>
+      <odeBlockId>block-mwvxc2ec-rt3becl9q</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws7qafi-z14u1kun2</odePageId>
+          <odeBlockId>block-mwvxc2ec-rt3becl9q</odeBlockId>
+          <odeIdeviceId>idevice-1795599086626-gif8zk90b</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Nuestro calendario de trabajo</strong></p>
+<p style="text-align: justify;"><br />Para preparar nuestra consulta médica teatralizada seguiremos distintas fases de trabajo.</p>
+<p style="text-align: justify;">Comenzaremos investigando las enfermedades, continuaremos elaborando el guion y terminaremos con los ensayos, la representación y la evaluación.</p>
+<p style="text-align: justify;">Consulta la siguiente línea temporal para conocer la organización de las actividades. La distribución de las sesiones es orientativa y podrá adaptarse a las necesidades del grupo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795599086626-gif8zk90b","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Nuestro calendario de trabajo</strong></p>\n<p style=\"text-align: justify;\"><br />Para preparar nuestra consulta médica teatralizada seguiremos distintas fases de trabajo.</p>\n<p style=\"text-align: justify;\">Comenzaremos investigando las enfermedades, continuaremos elaborando el guion y terminaremos con los ensayos, la representación y la evaluación.</p>\n<p style=\"text-align: justify;\">Consulta la siguiente línea temporal para conocer la organización de las actividades. La distribución de las sesiones es orientativa y podrá adaptarse a las necesidades del grupo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws7qafi-z14u1kun2</odePageId>
+      <odeBlockId>block-mwvxduku-n6alpa3f2</odeBlockId>
+      <blockName>Archivos adjuntos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws7qafi-z14u1kun2</odePageId>
+          <odeBlockId>block-mwvxduku-n6alpa3f2</odeBlockId>
+          <odeIdeviceId>idevice-1795599169804-gjcppo47w</odeIdeviceId>
+          <odeIdeviceTypeName>file-attachment</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- File attachment iDevice template start -->
+<div class="exe-file-attachment-template">
+  <!-- iDevice content start -->
+  <div class="fileAttachment-IDevice"><ul class="fileAttachment-list"><li class="fileAttachment-item fileAttachment-item--pdf"><a class="fileAttachment-link" href="{{context_path}}/content/resources/Linea_temporal_SdA_Salud_Enfermedad_Teatro_3ESO.pdf" download="Linea_temporal_SdA_Salud_Enfermedad_Teatro_3ESO.pdf">
+                <span class="fileAttachment-icon fileAttachment-icon--pdf" aria-hidden="true"><svg class="fileAttachment-glyph" viewBox="0 0 40 48" width="40" height="48" focusable="false" aria-hidden="true"><path class="fileAttachment-glyph-page" d="M4 2h22l10 10v34a0 0 0 0 1 0 0H4a0 0 0 0 1 0 0V2z"/><path class="fileAttachment-glyph-fold" d="M26 2l10 10H26z"/><text class="fileAttachment-glyph-label" x="20" y="34" text-anchor="middle">PDF</text></svg></span>
+                <span class="fileAttachment-text">
+                    <span class="exe-sr-only">Descargar </span><span class="fileAttachment-title">Linea_temporal_SdA_Salud_Enfermedad_Teatro_3ESO.pdf</span>
+                    <span class="fileAttachment-meta">73.2 KB</span>
+                </span>
+            </a></li></ul></div>
+  <!-- iDevice content end -->
+</div>
+<!-- File attachment iDevice template end -->
+]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795599169804-gjcppo47w","intro":"","showDescriptions":true,"attachments":[{"url":"{{context_path}}/content/resources/Linea_temporal_SdA_Salud_Enfermedad_Teatro_3ESO.pdf","filename":"Linea_temporal_SdA_Salud_Enfermedad_Teatro_3ESO.pdf","mimeType":"application/pdf","size":74906,"title":"","description":""}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws7qk9b-b5es7wtju</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades y tareas</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades y tareas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades y tareas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws7qk9b-b5es7wtju</odePageId>
+      <odeBlockId>block-mwvxgx1p-j3jo5elhj</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws7qk9b-b5es7wtju</odePageId>
+          <odeBlockId>block-mwvxgx1p-j3jo5elhj</odeBlockId>
+          <odeIdeviceId>idevice-1795599312972-j7kuhotao</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Nuestro plan de actividades</strong></p>
+<p style="text-align: justify;"><br />A lo largo del proyecto realizaremos diferentes actividades para investigar la salud y la enfermedad y preparar nuestra representación teatral.</p>
+<p style="text-align: justify;">Comenzaremos reflexionando sobre la salud, investigaremos enfermedades y aprenderemos a distinguir la información científica fiable de los bulos.</p>
+<p style="text-align: justify;">Después elaboraremos nuestro guion con herramientas digitales, prepararemos materiales de apoyo y ensayaremos la consulta médica.</p>
+<p style="text-align: justify;">Finalmente, compartiremos nuestros aprendizajes de forma responsable y reflexionaremos sobre nuestro trabajo.</p>
+<p style="text-align: justify;">En el siguiente documento podéis consultar las actividades previstas, su organización, duración aproximada y herramientas digitales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795599312972-j7kuhotao","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Nuestro plan de actividades</strong></p>\n<p style=\"text-align: justify;\"><br />A lo largo del proyecto realizaremos diferentes actividades para investigar la salud y la enfermedad y preparar nuestra representación teatral.</p>\n<p style=\"text-align: justify;\">Comenzaremos reflexionando sobre la salud, investigaremos enfermedades y aprenderemos a distinguir la información científica fiable de los bulos.</p>\n<p style=\"text-align: justify;\">Después elaboraremos nuestro guion con herramientas digitales, prepararemos materiales de apoyo y ensayaremos la consulta médica.</p>\n<p style=\"text-align: justify;\">Finalmente, compartiremos nuestros aprendizajes de forma responsable y reflexionaremos sobre nuestro trabajo.</p>\n<p style=\"text-align: justify;\">En el siguiente documento podéis consultar las actividades previstas, su organización, duración aproximada y herramientas digitales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws7qk9b-b5es7wtju</odePageId>
+      <odeBlockId>block-mwvxhg6s-lkrou5ez0</odeBlockId>
+      <blockName>Archivos adjuntos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws7qk9b-b5es7wtju</odePageId>
+          <odeBlockId>block-mwvxhg6s-lkrou5ez0</odeBlockId>
+          <odeIdeviceId>idevice-1795599337779-6n2g6d6iv</odeIdeviceId>
+          <odeIdeviceTypeName>file-attachment</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- File attachment iDevice template start -->
+<div class="exe-file-attachment-template">
+  <!-- iDevice content start -->
+  <div class="fileAttachment-IDevice"><ul class="fileAttachment-list"><li class="fileAttachment-item fileAttachment-item--pdf"><a class="fileAttachment-link" href="{{context_path}}/content/resources/MEPT_6.1. Asociamos tareas a Criterios de evaluación (1).pdf" download="MEPT_6.1. Asociamos tareas a Criterios de evaluación (1).pdf">
+                <span class="fileAttachment-icon fileAttachment-icon--pdf" aria-hidden="true"><svg class="fileAttachment-glyph" viewBox="0 0 40 48" width="40" height="48" focusable="false" aria-hidden="true"><path class="fileAttachment-glyph-page" d="M4 2h22l10 10v34a0 0 0 0 1 0 0H4a0 0 0 0 1 0 0V2z"/><path class="fileAttachment-glyph-fold" d="M26 2l10 10H26z"/><text class="fileAttachment-glyph-label" x="20" y="34" text-anchor="middle">PDF</text></svg></span>
+                <span class="fileAttachment-text">
+                    <span class="exe-sr-only">Descargar </span><span class="fileAttachment-title">MEPT_6.1. Asociamos tareas a Criterios de evaluación (1).pdf</span>
+                    <span class="fileAttachment-meta">105.3 KB</span>
+                </span>
+            </a></li></ul></div>
+  <!-- iDevice content end -->
+</div>
+<!-- File attachment iDevice template end -->
+]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795599337779-6n2g6d6iv","intro":"","showDescriptions":true,"attachments":[{"url":"{{context_path}}/content/resources/MEPT_6.1. Asociamos tareas a Criterios de evaluación (1).pdf","filename":"MEPT_6.1. Asociamos tareas a Criterios de evaluación (1).pdf","mimeType":"application/pdf","size":107865,"title":"","description":""}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws7qtkq-jlrwkcim5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Cómo vamos a evaluar?</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Cómo vamos a evaluar?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Cómo vamos a evaluar?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws7qtkq-jlrwkcim5</odePageId>
+      <odeBlockId>block-mwvxlb2g-pw7jr98bz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws7qtkq-jlrwkcim5</odePageId>
+          <odeBlockId>block-mwvxlb2g-pw7jr98bz</odeBlockId>
+          <odeIdeviceId>idevice-1795599517767-ti9ln75op</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>¿Cómo vamos a evaluar nuestro aprendizaje?</strong></p>
+<p style="text-align: justify;"><br />A lo largo del proyecto valoraremos tanto el proceso de investigación como el guion y la representación de nuestra consulta médica.</p>
+<p style="text-align: justify;">No se trata únicamente de realizar una buena actuación teatral, sino de demostrar que comprendemos las enfermedades y sabemos explicarlas científicamente.</p>
+<p style="text-align: justify;"><strong>¿Qué tendremos en cuenta?</strong></p>
+<p style="text-align: justify;">- La investigación: utilización de fuentes fiables, contraste de información y comprensión de las enfermedades.</p>
+<p style="text-align: justify;">- El guion y la representación: rigor científico, claridad de las explicaciones y utilización adecuada de la información.<br />- El trabajo en equipo: participación, responsabilidad y colaboración.<br />- La reflexión personal: capacidad para reconocer nuestros logros y mejorar nuestro aprendizaje.</p>
+<p style="text-align: justify;"><br /><strong>¿Qué instrumentos utilizaremos?</strong></p>
+<p style="text-align: justify;"><br />La docente empleará una lista de cotejo y una rúbrica para valorar nuestro trabajo.</p>
+<p style="text-align: justify;">También realizaremos actividades de autoevaluación y coevaluación para reflexionar sobre nuestra participación y la colaboración con los compañeros y compañeras.</p>
+<p style="text-align: justify;"><strong>Recuerda: </strong>lo más importante es comprender los contenidos científicos, participar y aprovechar las sugerencias para mejorar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795599517767-ti9ln75op","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>¿Cómo vamos a evaluar nuestro aprendizaje?</strong></p>\n<p style=\"text-align: justify;\"><br />A lo largo del proyecto valoraremos tanto el proceso de investigación como el guion y la representación de nuestra consulta médica.</p>\n<p style=\"text-align: justify;\">No se trata únicamente de realizar una buena actuación teatral, sino de demostrar que comprendemos las enfermedades y sabemos explicarlas científicamente.</p>\n<p style=\"text-align: justify;\"><strong>¿Qué tendremos en cuenta?</strong></p>\n<p style=\"text-align: justify;\">- La investigación: utilización de fuentes fiables, contraste de información y comprensión de las enfermedades.</p>\n<p style=\"text-align: justify;\">- El guion y la representación: rigor científico, claridad de las explicaciones y utilización adecuada de la información.<br />- El trabajo en equipo: participación, responsabilidad y colaboración.<br />- La reflexión personal: capacidad para reconocer nuestros logros y mejorar nuestro aprendizaje.</p>\n<p style=\"text-align: justify;\"><br /><strong>¿Qué instrumentos utilizaremos?</strong></p>\n<p style=\"text-align: justify;\"><br />La docente empleará una lista de cotejo y una rúbrica para valorar nuestro trabajo.</p>\n<p style=\"text-align: justify;\">También realizaremos actividades de autoevaluación y coevaluación para reflexionar sobre nuestra participación y la colaboración con los compañeros y compañeras.</p>\n<p style=\"text-align: justify;\"><strong>Recuerda: </strong>lo más importante es comprender los contenidos científicos, participar y aprovechar las sugerencias para mejorar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws7qtkq-jlrwkcim5</odePageId>
+      <odeBlockId>block-mwvxoj10-8d1mhkom7</odeBlockId>
+      <blockName>Archivos adjuntos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws7qtkq-jlrwkcim5</odePageId>
+          <odeBlockId>block-mwvxoj10-8d1mhkom7</odeBlockId>
+          <odeIdeviceId>idevice-1795599668051-ubxo7c99a</odeIdeviceId>
+          <odeIdeviceTypeName>file-attachment</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- File attachment iDevice template start -->
+<div class="exe-file-attachment-template">
+  <!-- iDevice content start -->
+  <div class="fileAttachment-IDevice"><ul class="fileAttachment-list"><li class="fileAttachment-item fileAttachment-item--pdf"><a class="fileAttachment-link" href="{{context_path}}/content/resources/Evaluacion_SdA_Salud_Enfermedad_Teatro_3ESO_ (1).pdf" download="Evaluacion_SdA_Salud_Enfermedad_Teatro_3ESO_ (1).pdf">
+                <span class="fileAttachment-icon fileAttachment-icon--pdf" aria-hidden="true"><svg class="fileAttachment-glyph" viewBox="0 0 40 48" width="40" height="48" focusable="false" aria-hidden="true"><path class="fileAttachment-glyph-page" d="M4 2h22l10 10v34a0 0 0 0 1 0 0H4a0 0 0 0 1 0 0V2z"/><path class="fileAttachment-glyph-fold" d="M26 2l10 10H26z"/><text class="fileAttachment-glyph-label" x="20" y="34" text-anchor="middle">PDF</text></svg></span>
+                <span class="fileAttachment-text">
+                    <span class="exe-sr-only">Descargar </span><span class="fileAttachment-title">Evaluacion_SdA_Salud_Enfermedad_Teatro_3ESO_ (1).pdf</span>
+                    <span class="fileAttachment-meta">140.5 KB</span>
+                </span>
+            </a></li></ul></div>
+  <!-- iDevice content end -->
+</div>
+<!-- File attachment iDevice template end -->
+]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795599668051-ubxo7c99a","intro":"","showDescriptions":true,"attachments":[{"url":"{{context_path}}/content/resources/Evaluacion_SdA_Salud_Enfermedad_Teatro_3ESO_ (1).pdf","filename":"Evaluacion_SdA_Salud_Enfermedad_Teatro_3ESO_ (1).pdf","mimeType":"application/pdf","size":143912,"title":"","description":""}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws7r34b-cxvoyufp2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws7r34b-cxvoyufp2</odePageId>
+      <odeBlockId>block-mwvxp7ct-jdtzhxopi</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws7r34b-cxvoyufp2</odePageId>
+          <odeBlockId>block-mwvxp7ct-jdtzhxopi</odeBlockId>
+          <odeIdeviceId>idevice-1795599699580-bc6k47ben</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Guía didáctica</strong><br /><strong>La salud y la enfermedad a través del teatro</strong><br /><strong>Materia: </strong>Biología y Geología</p>
+<p style="text-align: justify;"><strong>Nivel educativo:</strong> 3.º de Educación Secundaria Obligatoria</p>
+<p style="text-align: justify;"><strong>Temporalización orientativa:</strong> 11 sesiones de 60 minutos para la secuencia de actividades, con posibilidad de adaptación al ritmo del grupo.</p>
+<p style="text-align: justify;"><strong>Descripción de la propuesta</strong></p>
+<p style="text-align: justify;">Esta situación de aprendizaje propone trabajar la salud y la enfermedad mediante la investigación científica y la expresión teatral.</p>
+<p style="text-align: justify;">El alumnado investigará enfermedades, analizará información científica, elaborará materiales digitales y preparará una consulta médica teatralizada, en la que deberá explicar síntomas, pruebas diagnósticas, resultados simulados, diagnóstico y tratamiento.</p>
+<p style="text-align: justify;">Se pretende fomentar la comprensión científica, la comunicación, la colaboración y el uso responsable de las tecnologías digitales.</p>
+<p style="text-align: justify;"><strong>Metodología</strong></p>
+<p style="text-align: justify;">Se empleará una metodología activa basada en la investigación guiada, el aprendizaje cooperativo y la elaboración de un producto final.</p>
+<p style="text-align: justify;">Se utilizarán herramientas como Padlet, Symbaloo y Google Docs, dentro del entorno digital autorizado por el centro.</p>
+<p style="text-align: justify;"><strong>Atención a la diversidad y DUA</strong></p>
+<p style="text-align: justify;">Se facilitarán modelos de guion, glosarios, apoyos visuales, instrucciones claras y diferentes oportunidades para revisar y mejorar los trabajos.</p>
+<p style="text-align: justify;">Se contemplará la flexibilidad en los tiempos y en las formas de participación, así como alternativas cuando existan dificultades de acceso a dispositivos o conexión.</p>
+<p style="text-align: justify;"><strong>Evaluación</strong></p>
+<p style="text-align: justify;">La evaluación será continua y formativa, tomando como referentes los criterios de evaluación de Biología y Geología de 3.º de ESO establecidos en la Orden de 30 de mayo de 2023 de Andalucía.</p>
+<p style="text-align: justify;">Se utilizarán una lista de cotejo, una rúbrica analítica y un cuestionario de autoevaluación y coevaluación.</p>
+<p style="text-align: justify;"><strong>Relación de actividades y criterios de evaluación</strong></p>
+<p style="text-align: justify;">El documento adjunto recoge las actividades propuestas, los criterios de evaluación asociados, los agrupamientos, los tiempos aproximados y las herramientas digitales que se utilizarán.</p>
+<p><strong>Organización de los agrupamientos y temporalización</strong></p>
+<p>La situación de aprendizaje se organiza en 11 sesiones de 60 minutos, distribuidas entre motivación, investigación, creación, representación y evaluación.</p>
+<p>Durante las actividades de investigación y contraste de información se podrán formar equipos cooperativos de cuatro integrantes, con distribución de funciones y responsabilidades.</p>
+<p>Para la elaboración del guion y la representación final, el alumnado trabajará por parejas, asumiendo los papeles de paciente y médico o médica. Ambos integrantes participarán en la investigación y elaboración de las explicaciones científicas.</p>
+<p>La temporalización será flexible y podrá adaptarse a las necesidades del grupo y al desarrollo de las situaciones de aprendizaje anteriores relacionadas con las funciones vitales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795599699580-bc6k47ben","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Guía didáctica</strong><br /><strong>La salud y la enfermedad a través del teatro</strong><br /><strong>Materia: </strong>Biología y Geología</p>\n<p style=\"text-align: justify;\"><strong>Nivel educativo:</strong> 3.º de Educación Secundaria Obligatoria</p>\n<p style=\"text-align: justify;\"><strong>Temporalización orientativa:</strong> 11 sesiones de 60 minutos para la secuencia de actividades, con posibilidad de adaptación al ritmo del grupo.</p>\n<p style=\"text-align: justify;\"><strong>Descripción de la propuesta</strong></p>\n<p style=\"text-align: justify;\">Esta situación de aprendizaje propone trabajar la salud y la enfermedad mediante la investigación científica y la expresión teatral.</p>\n<p style=\"text-align: justify;\">El alumnado investigará enfermedades, analizará información científica, elaborará materiales digitales y preparará una consulta médica teatralizada, en la que deberá explicar síntomas, pruebas diagnósticas, resultados simulados, diagnóstico y tratamiento.</p>\n<p style=\"text-align: justify;\">Se pretende fomentar la comprensión científica, la comunicación, la colaboración y el uso responsable de las tecnologías digitales.</p>\n<p style=\"text-align: justify;\"><strong>Metodología</strong></p>\n<p style=\"text-align: justify;\">Se empleará una metodología activa basada en la investigación guiada, el aprendizaje cooperativo y la elaboración de un producto final.</p>\n<p style=\"text-align: justify;\">Se utilizarán herramientas como Padlet, Symbaloo y Google Docs, dentro del entorno digital autorizado por el centro.</p>\n<p style=\"text-align: justify;\"><strong>Atención a la diversidad y DUA</strong></p>\n<p style=\"text-align: justify;\">Se facilitarán modelos de guion, glosarios, apoyos visuales, instrucciones claras y diferentes oportunidades para revisar y mejorar los trabajos.</p>\n<p style=\"text-align: justify;\">Se contemplará la flexibilidad en los tiempos y en las formas de participación, así como alternativas cuando existan dificultades de acceso a dispositivos o conexión.</p>\n<p style=\"text-align: justify;\"><strong>Evaluación</strong></p>\n<p style=\"text-align: justify;\">La evaluación será continua y formativa, tomando como referentes los criterios de evaluación de Biología y Geología de 3.º de ESO establecidos en la Orden de 30 de mayo de 2023 de Andalucía.</p>\n<p style=\"text-align: justify;\">Se utilizarán una lista de cotejo, una rúbrica analítica y un cuestionario de autoevaluación y coevaluación.</p>\n<p style=\"text-align: justify;\"><strong>Relación de actividades y criterios de evaluación</strong></p>\n<p style=\"text-align: justify;\">El documento adjunto recoge las actividades propuestas, los criterios de evaluación asociados, los agrupamientos, los tiempos aproximados y las herramientas digitales que se utilizarán.</p>\n<p><strong>Organización de los agrupamientos y temporalización</strong></p>\n<p>La situación de aprendizaje se organiza en 11 sesiones de 60 minutos, distribuidas entre motivación, investigación, creación, representación y evaluación.</p>\n<p>Durante las actividades de investigación y contraste de información se podrán formar equipos cooperativos de cuatro integrantes, con distribución de funciones y responsabilidades.</p>\n<p>Para la elaboración del guion y la representación final, el alumnado trabajará por parejas, asumiendo los papeles de paciente y médico o médica. Ambos integrantes participarán en la investigación y elaboración de las explicaciones científicas.</p>\n<p>La temporalización será flexible y podrá adaptarse a las necesidades del grupo y al desarrollo de las situaciones de aprendizaje anteriores relacionadas con las funciones vitales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws7r34b-cxvoyufp2</odePageId>
+      <odeBlockId>block-mwvxrcqc-jrocys8kv</odeBlockId>
+      <blockName>Archivos adjuntos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws7r34b-cxvoyufp2</odePageId>
+          <odeBlockId>block-mwvxrcqc-jrocys8kv</odeBlockId>
+          <odeIdeviceId>idevice-1795599799859-mzuud5zac</odeIdeviceId>
+          <odeIdeviceTypeName>file-attachment</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- File attachment iDevice template start -->
+<div class="exe-file-attachment-template">
+  <!-- iDevice content start -->
+  <div class="fileAttachment-IDevice"><ul class="fileAttachment-list"><li class="fileAttachment-item fileAttachment-item--pdf"><a class="fileAttachment-link" href="{{context_path}}/content/resources/MEPT_6.1. Asociamos tareas a Criterios de evaluación (1).pdf" download="MEPT_6.1. Asociamos tareas a Criterios de evaluación (1).pdf">
+                <span class="fileAttachment-icon fileAttachment-icon--pdf" aria-hidden="true"><svg class="fileAttachment-glyph" viewBox="0 0 40 48" width="40" height="48" focusable="false" aria-hidden="true"><path class="fileAttachment-glyph-page" d="M4 2h22l10 10v34a0 0 0 0 1 0 0H4a0 0 0 0 1 0 0V2z"/><path class="fileAttachment-glyph-fold" d="M26 2l10 10H26z"/><text class="fileAttachment-glyph-label" x="20" y="34" text-anchor="middle">PDF</text></svg></span>
+                <span class="fileAttachment-text">
+                    <span class="exe-sr-only">Descargar </span><span class="fileAttachment-title">MEPT_6.1. Asociamos tareas a Criterios de evaluación (1).pdf</span>
+                    <span class="fileAttachment-meta">105.3 KB</span>
+                </span>
+            </a></li></ul></div>
+  <!-- iDevice content end -->
+</div>
+<!-- File attachment iDevice template end -->
+]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795599799859-mzuud5zac","intro":"","showDescriptions":true,"attachments":[{"url":"{{context_path}}/content/resources/MEPT_6.1. Asociamos tareas a Criterios de evaluación (1).pdf","filename":"MEPT_6.1. Asociamos tareas a Criterios de evaluación (1).pdf","mimeType":"application/pdf","size":107865,"title":"","description":""}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws7rc0k-ppkp8ilvo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos y descarga</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws7rc0k-ppkp8ilvo</odePageId>
+      <odeBlockId>block-mwvxso99-bydblo223</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws7rc0k-ppkp8ilvo</odePageId>
+          <odeBlockId>block-mwvxso99-bydblo223</odeBlockId>
+          <odeIdeviceId>idevice-1795599861452-spi3u5mim</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Créditos y descarga</strong><br /><strong>Autoría</strong><br /><strong>Esther</strong></p>
+<p style="text-align: justify;"><strong>Título del recurso</strong></p>
+<p style="text-align: justify;">La salud y la enfermedad a través del teatro en 3.º de ESO.</p>
+<p style="text-align: justify;"><strong>Descripción</strong></p>
+<p style="text-align: justify;">Recurso educativo digital dirigido al alumnado de Biología y Geología de 3.º de Educación Secundaria Obligatoria.</p>
+<p style="text-align: justify;">Mediante la investigación científica y el trabajo colaborativo, el alumnado aprenderá sobre la salud y la enfermedad y preparará una consulta médica teatralizada.</p>
+<p style="text-align: justify;">El recurso incluye actividades, materiales de investigación, herramientas digitales, una línea temporal, criterios e instrumentos de evaluación.</p>
+<p style="text-align: justify;"><strong>Licencia de uso</strong></p>
+<p style="text-align: justify;">Este recurso educativo original se publica bajo licencia <strong>Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0).</strong></p>
+<p style="text-align: justify;">Se permite compartir y adaptar el material, siempre que se reconozca su autoría y se indiquen los cambios realizados.</p>
+<p style="text-align: justify;"><a href="https://creativecommons.org/licenses/by/4.0/deed.es" title="Consultar licencia CC BY 4.0">https://creativecommons.org/licenses/by/4.0/deed.es</a></p>
+<p style="text-align: justify;">Los materiales de terceros enlazados o incorporados mantienen sus respectivas licencias y condiciones de uso.</p>
+<p style="text-align: justify;"><strong>Descarga del recurso editable</strong></p>
+<p style="text-align: justify;">En este apartado podrás descargar el archivo editable del proyecto para reutilizarlo o adaptarlo a otras situaciones de aprendizaje.</p>
+<p><strong>Créditos de la imagen de portada</strong></p>
+<p>Ilustración de una consulta médica teatralizada con muñecos, generada mediante inteligencia artificial (ChatGPT, OpenAI) para este proyecto educativo.</p>
+<p>Imagen generada específicamente para el recurso, sin utilización de fotografías de personas reales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795599861452-spi3u5mim","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Créditos y descarga</strong><br /><strong>Autoría</strong><br /><strong>Esther</strong></p>\n<p style=\"text-align: justify;\"><strong>Título del recurso</strong></p>\n<p style=\"text-align: justify;\">La salud y la enfermedad a través del teatro en 3.º de ESO.</p>\n<p style=\"text-align: justify;\"><strong>Descripción</strong></p>\n<p style=\"text-align: justify;\">Recurso educativo digital dirigido al alumnado de Biología y Geología de 3.º de Educación Secundaria Obligatoria.</p>\n<p style=\"text-align: justify;\">Mediante la investigación científica y el trabajo colaborativo, el alumnado aprenderá sobre la salud y la enfermedad y preparará una consulta médica teatralizada.</p>\n<p style=\"text-align: justify;\">El recurso incluye actividades, materiales de investigación, herramientas digitales, una línea temporal, criterios e instrumentos de evaluación.</p>\n<p style=\"text-align: justify;\"><strong>Licencia de uso</strong></p>\n<p style=\"text-align: justify;\">Este recurso educativo original se publica bajo licencia <strong>Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0).</strong></p>\n<p style=\"text-align: justify;\">Se permite compartir y adaptar el material, siempre que se reconozca su autoría y se indiquen los cambios realizados.</p>\n<p style=\"text-align: justify;\"><a href=\"https://creativecommons.org/licenses/by/4.0/deed.es\" title=\"Consultar licencia CC BY 4.0\">https://creativecommons.org/licenses/by/4.0/deed.es</a></p>\n<p style=\"text-align: justify;\">Los materiales de terceros enlazados o incorporados mantienen sus respectivas licencias y condiciones de uso.</p>\n<p style=\"text-align: justify;\"><strong>Descarga del recurso editable</strong></p>\n<p style=\"text-align: justify;\">En este apartado podrás descargar el archivo editable del proyecto para reutilizarlo o adaptarlo a otras situaciones de aprendizaje.</p>\n<p><strong>Créditos de la imagen de portada</strong></p>\n<p>Ilustración de una consulta médica teatralizada con muñecos, generada mediante inteligencia artificial (ChatGPT, OpenAI) para este proyecto educativo.</p>\n<p>Imagen generada específicamente para el recurso, sin utilización de fotografías de personas reales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws7rc0k-ppkp8ilvo</odePageId>
+      <odeBlockId>block-mx0er7z3-rag8umwvz</odeBlockId>
+      <blockName>Archivos adjuntos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws7rc0k-ppkp8ilvo</odePageId>
+          <odeBlockId>block-mx0er7z3-rag8umwvz</odeBlockId>
+          <odeIdeviceId>idevice-1795870211869-gx7opj146</odeIdeviceId>
+          <odeIdeviceTypeName>file-attachment</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- File attachment iDevice template start -->
+<div class="exe-file-attachment-template">
+  <!-- iDevice content start -->
+  <div class="fileAttachment-IDevice"><ul class="fileAttachment-list"><li class="fileAttachment-item fileAttachment-item--archive"><a class="fileAttachment-link" href="{{context_path}}/content/resources/la-salud-y-la-enfermedad-a-traves-del-teatro.elpx" download="la-salud-y-la-enfermedad-a-traves-del-teatro.elpx">
+                <span class="fileAttachment-icon fileAttachment-icon--archive" aria-hidden="true"><svg class="fileAttachment-glyph" viewBox="0 0 40 48" width="40" height="48" focusable="false" aria-hidden="true"><path class="fileAttachment-glyph-page" d="M4 2h22l10 10v34a0 0 0 0 1 0 0H4a0 0 0 0 1 0 0V2z"/><path class="fileAttachment-glyph-fold" d="M26 2l10 10H26z"/><text class="fileAttachment-glyph-label" x="20" y="34" text-anchor="middle">ELPX</text></svg></span>
+                <span class="fileAttachment-text">
+                    <span class="exe-sr-only">Descargar </span><span class="fileAttachment-title">la-salud-y-la-enfermedad-a-traves-del-teatro.elpx</span>
+                    <span class="fileAttachment-meta">711.1 KB</span>
+                </span>
+            </a></li></ul></div>
+  <!-- iDevice content end -->
+</div>
+<!-- File attachment iDevice template end -->
+]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795870211869-gx7opj146","intro":"","showDescriptions":true,"attachments":[{"url":"{{context_path}}/content/resources/la-salud-y-la-enfermedad-a-traves-del-teatro.elpx","filename":"la-salud-y-la-enfermedad-a-traves-del-teatro.elpx","mimeType":"application/zip","size":728215,"title":"","description":""}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
